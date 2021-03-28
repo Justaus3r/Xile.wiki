@@ -1,4 +1,4 @@
-### Readme.md 👋
+### WIKI-CHAN 👋
 ## Penta
 [![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
 ![Contribution](https://img.shields.io/badge/Contributions-Welcome-<brightgreen>)
